@@ -10,7 +10,7 @@
 ### Functions and Options:
 
 - **[man]**
-  - **Description**: This function allows you to access the manual page for Hyde-cli. It provides detailed documentation and usage instructions.
+  - **Description**: This function allows you to access the usage page for Hyde-cli.
   - **Command**: `Hyde man`
 
 - **[version]**
