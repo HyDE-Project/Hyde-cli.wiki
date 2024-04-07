@@ -5,8 +5,6 @@
 
 **Version**: v0.5.0-95-g629a214
 
-**Hyde Clone Directory**: /home/user/GitHub/HyDE
-
 ---
 
 ### Functions and Options:
