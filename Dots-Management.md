@@ -37,7 +37,7 @@
 - **[sync]**
   - 💡  Overwrite current dots from the user .
   - ⌨️ `Hyde sync`
-  1. Create a folder  in  `~/.config/hyde/user ` 
+  1. Create a folder  in  `~/.config/hyde/user `. For custom directory add 'userPrefsDir=path/to/user/directory' in '~/.config/hyde/hyde.conf' for custom user path
   2. To add files be sure to follow how the actual file hierarchy looks in $HOME 
   - ❗ You're truly in control of what files you want to overwrite, overwriting critical files like scripts will break EVERYTHING!
   - 📺  ![image](https://github.com/kRHYME7/Hyde-cli/assets/53417443/8687f126-2495-4e8d-bddc-5a1b19c3064e)
