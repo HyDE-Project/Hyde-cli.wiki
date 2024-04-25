@@ -33,6 +33,24 @@
   - 💡 Upgrade dots from the repository to ensure you have the latest configurations.
   - ⌨️ `Hyde upgrade`
 
+- **[restore]**
+  - 💡 Restore previous configurations or settings.
+    - [Config]: Restore Dots from the default '~/.cache/hyde/.cache/hyde/hyde-Clone'.
+    - 📺 https://youtu.be/l3CiiSTpJ78
+ 
+    - [Clone]: Restore Dots from a Clone Repository.
+    - [BackUp]: Restore Dots from a previous Backup. (Note: Files might not be complete)
+    - [Link]: Link a Clone Directory. Useful for changing your CloneDir.
+  - ⌨️ `Hyde restore [Config/Clone/BackUp/Link]`
+
+
+- **[backup]**
+  - 💡 Manage backups of your current configuration.
+    - [all]: Backup the current configuration.
+    - [revert]: Revert to a Previous Backup.
+    - [list]: List available backups.
+    - [clean]: Clear storage by deleting old backups.
+  - ⌨️ `Hyde backup [all/revert/list/clean]`
 
 - **[sync]**
   - 💡  Overwrite current dots from the user .
@@ -42,21 +60,6 @@
   - ❗ You're truly in control of what files you want to overwrite, overwriting critical files like scripts will break EVERYTHING!
   - 📺  ![image](https://github.com/kRHYME7/Hyde-cli/assets/53417443/8687f126-2495-4e8d-bddc-5a1b19c3064e)
 
-- **[restore]**
-  - 💡 Restore previous configurations or settings.
-    - [Config]: Restore Dots from the default '/home/user/GitHub/HyDE/Configs'.
-    - [Clone]: Restore Dots from a Clone Repository.
-    - [BackUp]: Restore Dots from a previous Backup. (Note: Files might not be complete)
-    - [Link]: Link a Clone Directory. Useful for changing your CloneDir.
-  - ⌨️ `Hyde restore [Config/Clone/BackUp/Link]`
-
-- **[backup]**
-  - 💡 Manage backups of your current configuration.
-    - [all]: Backup the current configuration.
-    - [revert]: Revert to a Previous Backup.
-    - [list]: List available backups.
-    - [clean]: Clear storage by deleting old backups.
-  - ⌨️ `Hyde backup [all/revert/list/clean]`
 
 - **[cache]**
   - 💡 Manage Hyde's Cache to ensure smooth functioning.
