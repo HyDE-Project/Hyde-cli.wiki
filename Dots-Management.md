@@ -32,6 +32,7 @@
 - **[upgrade]**
   - 💡 Upgrade dots from the repository to ensure you have the latest configurations.
   - ⌨️ `Hyde upgrade`
+  - ❗ Partially complete I would recommend ` Hyde restore Config ` if you intended to update only the configurations
 
 - **[restore]**
   - 💡 Restore previous configurations or settings.
@@ -47,13 +48,13 @@
 - **[backup]**
   - 💡 Manage backups of your current configuration.
     - [all]: Backup the current configuration.
-    - [revert]: Revert to a Previous Backup.
+    - [revert]: Revert to a Previous Backup run by ` Hyde backup all`.
     - [list]: List available backups.
     - [clean]: Clear storage by deleting old backups.
   - ⌨️ `Hyde backup [all/revert/list/clean]`
 
 - **[sync]**
-  - 💡  Overwrite current dots from the user .
+  - 💡  Overwrite current dots from the user.
   - ⌨️ `Hyde sync`
   1. Create a folder  in  `~/.config/hyde/user `. For custom directory add 'userPrefsDir=path/to/user/directory' in '~/.config/hyde/hyde.conf' for custom user path
   2. To add files be sure to follow how the actual file hierarchy looks in $HOME 
@@ -65,6 +66,7 @@
   - 💡 Manage Hyde's Cache to ensure smooth functioning.
     - [reload]: Reload Wallpaper Cache.
     - [rebuild]: Force rebuild cache.
+    * Rebuilding cache requires at least 6Gb of extra storage during the whole process.   
   - ⌨️ `Hyde cache [reload/rebuild]`
 
 - **[theme]**
