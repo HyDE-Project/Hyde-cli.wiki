@@ -1,13 +1,7 @@
 
----
-
-## Hyde-cli Usage Wiki
-
-**Version**: v0.5.2-27
-
----
-
 ### Functions and Options:
+
+Hyde [functions] [options]
 
 - **[man]**
   - 💡 This function allows you to access the usage page for Hyde-cli.
